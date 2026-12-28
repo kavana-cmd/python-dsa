@@ -1,0 +1,14 @@
+# PyCharm
+.idea/
+
+# Virtual environments
+venv/
+.venv/
+virtual_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
